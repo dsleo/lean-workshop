@@ -30,3 +30,7 @@ lake build
 The two cache commands download Mathlib and [TauCeti](https://github.com/TauCetiProject/TauCeti) already compiled;
 without them the build compiles both. To build one paper, name it: `lake build LargeStepsizes`,
 `lake build ShallowRelu` or `lake build Hciz`.
+
+## License
+
+[Apache 2.0](LICENSE). It covers the Lean code and notes here, not the papers.
