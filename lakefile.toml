@@ -1,0 +1,25 @@
+name = "LeanWorkshop"
+defaultTargets = ["LargeStepsizes", "ShallowRelu", "Hciz"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.unusedSectionVars = false
+
+# TauCeti pins the matching Mathlib commit.
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "main-2026-12-23"
+
+[[lean_lib]]
+name = "LargeStepsizes"
+srcDir = "large-stepsizes"
+
+[[lean_lib]]
+name = "ShallowRelu"
+srcDir = "shallow-relu"
+
+[[lean_lib]]
+name = "Hciz"
+srcDir = "hciz"
